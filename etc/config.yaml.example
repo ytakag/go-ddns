@@ -1,0 +1,7 @@
+listenIP: 127.0.0.1
+listenPort: 15353
+zoneFilePath: ./zone.yaml
+ddns:
+  parentZone: <127.0.0.1:15353 or ns1.example.com:53>
+  zone-ns1.example.com: Pre-Shared-Key-1
+  zone-ns2.example.com: Pre-Shared-Key-2

@@ -1,0 +1,16 @@
+[Unit]
+Description=go-ddns Authoritative Server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/go-ddns --config /etc/go-ddns/config.yaml
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=always
+RestartSec=5
+StartLimitInterval=0
+KillMode=process
+TasksMax=infinity
+
+[Install]
+WantedBy=multi-user.target
